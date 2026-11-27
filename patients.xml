@@ -11,7 +11,7 @@
     <patient id="P-102" status="stable">
         <name>Emily Johnson</name>
         <ward>Ward B</ward>
-        <condition>Asthma &amp; seasonal allergies</condition>
+        <condition>Asthma & seasonal allergies</condition>
         <observation code="TEMP" unit="C">36.8</observation>
     </patient>
 
